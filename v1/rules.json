@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2,
+  "version": 3,
   "minApp": "0.4.2",
   "about": "format은 이 문서의 형식 버전(앱이 지원하는 형식만 읽음), version은 내용의 판 번호(올릴 때마다 1씩), minApp은 이 문서를 쓸 수 있는 가장 낮은 앱 버전. DiskDisk가 홈 폴더의 무엇이 무엇인지 판단하는 규칙. rules는 위에서부터 처음 맞는 것 하나만 쓴다. path는 홈 기준이고 '*'는 아무 이름 하나, '*x'는 x로 끝나는 이름, 'x*'는 x로 시작하는 이름. handler가 없으면 그 폴더 하나가 항목이 된다. 텍스트의 {name}은 폴더 이름. command는 commands에 있는 이름만 쓸 수 있다.",
 
@@ -96,9 +96,9 @@
       "cleanup": { "method": "manual", "note": "Claude 앱의 설정(claude_desktop_config.json)이 함께 있어요. 앱을 지울 때 함께 지우세요." } },
     { "path": "Library/Application Support/com.apple.wallpaper", "handler": "group", "kind": "appData", "recover": "no",
       "purpose": "macOS 배경화면 설정과 내려받은 배경화면" },
-    { "path": "Library/Application Support/com.apple.wallpaper/aerials", "kind": "other", "recover": "redownload",
-      "purpose": "내려받은 에어리얼(움직이는) 배경화면 영상", "hint": "쓰지 않는 영상은 지워도 돼요. 그 배경화면을 다시 고르면 macOS가 다시 받아요",
-      "cleanup": { "method": "manual", "note": "macOS가 관리하는 폴더예요. 지금 쓰는 배경화면 영상도 함께 있어서 통째로 지우지 않아요." } },
+    { "path": "Library/Application Support/com.apple.wallpaper/aerials/videos", "kind": "other", "recover": "redownload",
+      "purpose": "내려받은 에어리얼(움직이는) 배경화면·화면 보호기 영상",
+      "hint": "지워도 그 배경화면이나 화면 보호기를 쓸 때 macOS가 다시 받아요. macOS에는 이 영상을 지우는 메뉴가 따로 없어요" },
     { "path": "Library/Group Containers/group.com.apple.SiriTTS", "kind": "appData", "recover": "redownload", "purpose": "Siri와 말하기 기능의 음성",
       "hint": "시스템 설정 > Siri 또는 손쉬운 사용 > 말하기에서 안 쓰는 음성을 지움",
       "cleanup": { "method": "manual", "note": "macOS가 관리해요. 시스템 설정에서 음성을 지우세요." } },
