@@ -2,7 +2,7 @@
   "formats" : {
     "1" : {
       "minApp" : "0.4.2",
-      "version" : 1
+      "version" : 2
     }
   },
   "latestApp" : "0.4.2"
