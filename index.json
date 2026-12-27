@@ -1,0 +1,9 @@
+{
+  "formats" : {
+    "1" : {
+      "minApp" : "0.4.2",
+      "version" : 1
+    }
+  },
+  "latestApp" : "0.4.2"
+}
